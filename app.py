@@ -206,25 +206,13 @@ def pe(URL):
                 post_device = '📱Устройство телефон(мод)'
                 channel_url = '@Iminemods'
                 post_channel = f'[{icon_ivent}Канал по модам/шейдерам/картам{icon_ivent}](https://t.me/Iminemods)'
-                post_text = f'{icon}{post_about}
- 
-{post_device}
-Версия: {version_post}
- 
-{post_channel}' 
+                post_text = f'{icon}{post_about}\n \n{post_device}\nВерсия: {version_post}\n \n{post_channel}' 
             else:
                 post_device = f'{icon2}мод для майнкрафт пе'
                 channel_url = '@minemob1'
                 post_version = f'{icon2}Версия: {version_post}'
                 post_channel = f'[{icon2_ivent}Канал по модам{icon2_ivent}](https://t.me/minemob1)'
-                post_text = f'{post_device}
-{post_version}
-{icon2}{title}
-
-{post_about}
-
- Теги: {version_teg_post}
-{post_channel}'
+                post_text = f'{post_device}\n{post_version}\n{icon2}{title}\n\n{post_about}\n\n Теги: {version_teg_post}\n{post_channel}'
             toggle_value(3)    
             
         elif URL == 'https://mcpehub.org/shaders/':
@@ -232,24 +220,13 @@ def pe(URL):
                 post_device = '📱Устройство телефон(шейдер)'
                 channel_url = '@Iminemods'
                 post_channel = f'[{icon_ivent}Канал по модам/шейдерам/картам{icon_ivent}](https://t.me/Iminemods)'
-                post_text = f'{icon}{post_about}
- 
-{post_device}
-Версия: {version_post}
- 
-{post_channel}'
+                post_text = f'{icon}{post_about}\n \n{post_device}\nВерсия: {version_post}\n \n{post_channel}'
             else:
                 post_device = f'{icon2}шейдер для майнкрафт пе'
                 channel_url = '@shaders1'
                 post_version = f'{icon2}Версия: {version_post}'
                 post_channel = f'[{icon2_ivent}Канал по шейдерам{icon2_ivent}](https://t.me/shaders1)'
-                post_text = f'{post_device}
-{post_version}
-{icon2}{title}
-{post_about}
-
- Теги: {version_teg_post}
-{post_channel}'
+                post_text = f'{post_device}\n{post_version}\n{icon2}{title}\n{post_about}\n\n Теги: {version_teg_post}\n{post_channel}'
             toggle_value(4)    
             
         elif URL == 'https://mcpehub.org/textures/':  
@@ -257,24 +234,13 @@ def pe(URL):
                 post_device = '📱Устройство телефон(текстурпак)' 
                 channel_url = '@Iminemods'
                 post_channel = f'[{icon_ivent}Канал по модам/шейдерам/картам{icon_ivent}](https://t.me/Iminemods)'
-                post_text = f'{icon}{post_about}
- 
-{post_device}
-Версия: {version_post}
- 
-{post_channel}'
+                post_text = f'{icon}{post_about}\n \n{post_device}\nВерсия: {version_post}\n \n{post_channel}'
             else:
                 post_device = f'{icon2}текстурпак для майнкрафт пе'
                 channel_url = '@shaders1'
                 post_version = f'{icon2}Версия: {version_post}'
                 post_channel = f'[{icon2_ivent}Канал по шейдерам{icon2_ivent}](https://t.me/shaders1)'
-                post_text = f'{post_device}
-{post_version}
-{icon2}{title}
-{post_about}
-
- Теги: {version_teg_post}
-{post_channel}'
+                post_text = f'{post_device}\n{post_version}\n{icon2}{title}\n{post_about}\n\n Теги: {version_teg_post}\n{post_channel}'
             toggle_value(5)
             
         elif URL == 'https://mcpehub.org/maps/':
@@ -282,20 +248,12 @@ def pe(URL):
                 post_device = '📱Устройство телефон(карта)'
                 channel_url = '@Iminemods'
                 post_channel = f'[{icon_ivent}Канал по модам/шейдерам/картам{icon_ivent}](https://t.me/Iminemods)'
-                post_text = f'{icon}{post_about}
- 
-{post_device}
- 
-{post_channel}'
+                post_text = f'{icon}{post_about}\n \n{post_device}\n \n{post_channel}'
             else:
                 post_device = f'{icon2}карта для майнкрафт пе'
                 channel_url = '@minemob2'
                 post_channel = f'[{icon2_ivent}Канал по картам{icon2_ivent}](https://t.me/minemob2)'
-                post_text = f'{post_device}
-{icon2}{title}
-{post_about}
- 
-{post_channel}'
+                post_text = f'{post_device}\n{icon2}{title}\n{post_about}\n \n{post_channel}'
             toggle_value(6)    
 
         print(now_str(), f'Канал {channel_url}, {post_device}')
@@ -367,23 +325,13 @@ def pc(URL):
                 post_device = '💻Устройство ПК(мод)'
                 channel_url = '@Iminemods'
                 post_channel = f'[{icon_ivent}Канал по модам/шейдерам/картам{icon_ivent}](https://t.me/Iminemods)'
-                post_text = f'{icon}{title_post}
- 
-{post_device}
-Версия: {version_post}
- 
-{post_channel}'
+                post_text = f'{icon}{title_post}\n \n{post_device}\nВерсия: {version_post}\n \n{post_channel}'
             else:
                 post_device = f'{icon2}мод для майнкрафт пк'
                 channel_url = '@minemob1'
                 post_version = f'{icon2}Версия: {version_post}'
                 post_channel = f'[{icon2_ivent}Канал по модам{icon2_ivent}](https://t.me/minemob1)'
-                post_text = f'{post_device}
-{post_version}
-{icon2}{title_post}
- 
-Теги: {version_teg_post}
-{post_channel}'
+                post_text = f'{post_device}\n{post_version}\n{icon2}{title_post}\n \nТеги: {version_teg_post}\n{post_channel}'
             toggle_value(0)    
             
         elif URL == 'https://ru-minecraft.ru/mody-minecraft/shaders/':
@@ -391,23 +339,13 @@ def pc(URL):
                 post_device = '💻Устройство ПК(шейдер)'
                 channel_url = '@Iminemods'
                 post_channel = f'[{icon_ivent}Канал по модам/шейдерам/картам{icon_ivent}](https://t.me/Iminemods)'
-                post_text = f'{icon}{title_post}
- 
-{post_device}
-Версия: {version_post}
- 
-{post_channel}'         
+                post_text = f'{icon}{title_post}\n \n{post_device}\nВерсия: {version_post}\n \n{post_channel}'         
             else:
                 post_device = f'{icon2}шейдеры для майнкрафт пк'
                 channel_url = '@shaders1'
                 post_version = f'{icon2}Версия: {version_post}'
                 post_channel = f'[{icon2_ivent}Канал по шейдерам{icon2_ivent}](https://t.me/shaders1)'
-                post_text = f'{post_device}
-{post_version}
-{icon2}{title_post}
- 
-Теги: {version_teg_post}
-{post_channel}'
+                post_text = f'{post_device}\n{post_version}\n{icon2}{title_post}\n \nТеги: {version_teg_post}\n{post_channel}'
             toggle_value(1)         
             
         elif URL == 'https://ru-minecraft.ru/karty-dlja-minecraft/':
@@ -415,23 +353,13 @@ def pc(URL):
                 post_device = '💻Устройство ПК(карта)'
                 channel_url = '@Iminemods'
                 post_channel = f'[{icon_ivent}Канал по модам/шейдерам/картам{icon_ivent}](https://t.me/Iminemods)'
-                post_text = f'{icon}{title_post}
- 
-{post_device}
-Версия: {version_post}
- 
-{post_channel}'
+                post_text = f'{icon}{title_post}\n \n{post_device}\nВерсия: {version_post}\n \n{post_channel}'
             else:
                 post_device = f'{icon2}карта для майнкрафт пк'
                 channel_url = '@minemob2'
                 post_version = f'{icon2}Версия: {version_post}'
                 post_channel = f'{icon2_ivent}[Канал по картам](https://t.me/minemob2)'
-                post_text = f'{post_device}
-{post_version}
-{icon2}{title_post}
- 
-Теги: {version_teg_post}
-{post_channel}'
+                post_text = f'{post_device}\n{post_version}\n{icon2}{title_post}\n \nТеги: {version_teg_post}\n{post_channel}'
             toggle_value(2)    
 
         print(now_str(), f'Канал {channel_url}, {post_device}')
