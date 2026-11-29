@@ -2,7 +2,7 @@ import os
 import telebot
 from telebot import TeleBot, types
 from bs4 import BeautifulSoup
-import requests
+from curl_cffi import requests
 from PIL import Image
 import time
 import random
@@ -30,7 +30,7 @@ def toggle_value(index):
     values = data['values']
     if index < 0 or index >= len(values):
         raise IndexError('Неверный индекс')
-    # переключение 0 ↔ 1
+    # переключение 0 <-> 1
     values[index] = 1 if values[index] == 0 else 0
     save_data(data)
     return values
@@ -43,6 +43,9 @@ print(now_str(), '---///Запуск бота///---')
 token = os.getenv("BOT_TOKEN2")
 bot = telebot.TeleBot(token)
 
+proxy_url = os.getenv("PROXY_URL")
+proxies = {"http": proxy_url, "https": proxy_url} if proxy_url else None
+
 con = sqlite3.connect('modtitle.db')
 cur = con.cursor()
 
@@ -52,15 +55,23 @@ icon2 = '🌱'
 icon2_ivent = '🍀'
 
 headers = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
     'Accept-Language': 'ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7',
     'Upgrade-Insecure-Requests': '1'
 }
 
+def fetch_url(url, timeout=15):
+    return requests.get(
+        url,
+        headers=headers,
+        impersonate="chrome",
+        proxies=proxies,
+        timeout=timeout
+    )
+
 def get_soup(url):
     try:
-        page = requests.get(url, headers=headers, timeout=15)
+        page = fetch_url(url, timeout=15)
         if page.status_code != 200:
             print(now_str(), f"⚠️ Ошибка HTTP {page.status_code} при запросе к {url}")
             return None
@@ -275,7 +286,7 @@ def pe(URL):
         allfilesurl = [u.replace("dlfile", "getfile") for u in allfilesurl]
             
         for i in range(len(allfilesurl)):
-            response = requests.get(url=allfilesurl[i], headers=headers, timeout=30)
+            response = fetch_url(allfilesurl[i], timeout=30)
             with open(allfilesname[i], 'wb') as file:
                 file.write(response.content)
             with open(allfilesname[i], 'rb') as file:
